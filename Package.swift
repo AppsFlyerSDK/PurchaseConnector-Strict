@@ -12,13 +12,13 @@ let package = Package(
             targets: ["PurchaseConnector"])
     ],
     dependencies: [
-        .package(url: "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Strict.git", exact: "7.1.0")
+        .package(url: "https://github.com/AppsFlyerSDK/appsflyer-apple-purchase-connector/releases/download/9.9.9/purchase-connector-static.xcframework.zip", exact: "7.1.0")
     ],
     targets: [
         .binaryTarget(
             name: "PurchaseConnector",
-            url: "https://github.com/AppsFlyerSDK/appsflyer-apple-purchase-connector/releases/download/7.1.0/purchase-connector-static.xcframework.zip",
-            checksum: "0b5c90a003635d3e04610f886bd9826de7122aefe466b39e025b9a2f66178a5c"
+            url: "https://github.com/AppsFlyerSDK/appsflyer-apple-purchase-connector/releases/download/9.9.9/purchase-connector-static.xcframework.zip",
+            checksum: "03cbc465b1000d658c8f9b55a14666f9ce3196f62d7cd302518b1cb03d8a0125"
         )
     ]
 )
